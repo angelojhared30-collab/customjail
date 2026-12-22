@@ -1,0 +1,31 @@
+ · YML
+name: CustomJail
+version: '1.0.0'
+main: com.custom.customjail.CustomJail
+api-version: '26.3'
+description: Timed jail system with an animated arrest.
+ 
+commands:
+  setjail:
+    description: Save the jail spawn location.
+    usage: /setjail
+    permission: customjail.admin
+  jail:
+    description: Jail an online or offline player.
+    usage: /jail <player> <time> [reason]
+    permission: customjail.admin
+  unjail:
+    description: Release a jailed player.
+    usage: /unjail <player>
+    permission: customjail.admin
+  jailtime:
+    description: Show your remaining jail time.
+    usage: /jailtime
+    permission: customjail.jailtime
+ 
+permissions:
+  customjail.admin:
+    default: op
+  customjail.jailtime:
+    default: true
+ 

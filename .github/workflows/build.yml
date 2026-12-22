@@ -1,10 +1,10 @@
 name: Build
- 
+
 on:
   push:
   pull_request:
   workflow_dispatch:
- 
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -21,4 +21,4 @@ jobs:
           name: CustomJail
           path: target/CustomJail-1.0.0.jar
           if-no-files-found: error
- 
+

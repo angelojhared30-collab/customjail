@@ -1,4 +1,3 @@
- · YML
 name: CustomJail
 version: '1.0.0'
 main: com.custom.customjail.CustomJail

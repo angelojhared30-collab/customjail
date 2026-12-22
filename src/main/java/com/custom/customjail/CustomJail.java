@@ -1,4 +1,3 @@
- · JAVA
 package com.custom.customjail;
  
 import net.kyori.adventure.text.Component;
